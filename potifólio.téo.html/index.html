@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+    <!-- Favicon otimizado com múltiplos tamanhos -->
+    <link rel="icon" href="img/logo_SB.jpeg" type="image/jpeg" sizes="32x32">
+    <link rel="icon" href="img/logo_SB.jpeg" type="image/jpeg" sizes="64x64">
+    <link rel="apple-touch-icon" href="img/logo_SB.jpeg" sizes="180x180">
+    <link rel="shortcut icon" href="img/logo_SB.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="css/portifolio.css">
+
+    <title>SB SOLUÇÕES AGROFLORESTAIS | Pulverização de Precisão com Drone</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Estilos adicionais para o footer com redes sociais */
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-icon:hover {
+            transform: translateY(-3px);
+            background: #2b7a3e;
+            color: white;
+        }
+
+        .social-icon.whatsapp:hover {
+            background: #25D366;
+        }
+
+        .social-icon.instagram:hover {
+            background: linear-gradient(45deg, #405DE6, #5851DB, #833AB4, #C13584, #E1306C, #FD1D1D);
+        }
+
+        .social-icon.facebook:hover {
+            background: #1877F2;
+        }
+
+        .social-icon.youtube:hover {
+            background: #FF0000;
+        }
+
+        .social-icon.linkedin:hover {
+            background: #0077B5;
+        }
+
+        .footer-divider {
+            width: 60px;
+            height: 2px;
+            background: #2b7a3e;
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #0a2b0e 0%, #0d3512 100%);
+            color: #f0f7e6;
+            padding: 2rem 0 1.5rem;
+            position: relative;
+        }
+
+        footer .container {
+            text-align: center;
+        }
+
+        .social-label {
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU HAMBURGUER - apenas mobile -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <button class="hamburger-menu" id="hamburgerBtn" aria-label="Menu principal" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+    </button>
+
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-title">Menu</span>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#servicos"><i class="fas fa-spray-can-sparkles"></i> Serviços</a></li>
+            <li><a href="#atuacao"><i class="fas fa-bullseye"></i> Atuação</a></li>
+            <li><a href="#simulador"><i class="fas fa-calculator"></i> Simulador</a></li>
+            <li><a href="#sobre"><i class="fas fa-user"></i> Sobre</a></li>
+            <li><a href="#contato"><i class="fas fa-phone-alt"></i> Contato</a></li>
+            <li><a href="galeria.html" target="_blank"><i class="fas fa-images"></i> Galeria</a></li>
+            <li> <a href="qrcoude.html">qrcode</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+            <p><i class="fab fa-whatsapp"></i> (67) 9259-7542</p>
+        </div>
+    </nav>
+
+    <a href="https://wa.me/556792597542?text=Olá%20Teófilo!%20Gostaria%20de%20saber%20mais%20sobre%20a%20pulverização%20com%20drone."
+        class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="header-wrapper">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="vídeo/Dronne.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+        <div class="header-overlay"></div>
+
+        <div class="header-content">
+            <div class="container">
+
+                <!-- CABEÇALHO COM LOGO E MENU DESKTOP -->
+                <div class="header-top">
+                    <a href="#" class="logo" aria-label="SB Soluções Agroflorestais">
+                        <div class="logo-icon logo-icon-large">
+                            <img src="img/logo_SB.jpeg" alt="Logo SB Soluções Agroflorestais">
+                        </div>
+                        <div class="logo-text-group">
+                            <div class="logo-text">SB SOLUÇÕES AGROFLORESTAL</div>
+                            <div class="logo-sub-line">
+                                <span>Pulverização de Precisão</span>
+                                <span class="sigla-badge">SB AgroTech</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- MENU DESKTOP - VISÍVEL EM COMPUTADORES -->
+                    <nav class="nav-links">
+                        <a href="#servicos">Serviços</a>
+                        <a href="#atuacao">Atuação</a>
+                        <a href="#simulador">Simulador</a>
+                        <a href="#sobre">Sobre</a>
+                        <a href="#contato">Contato</a>
+                        <a href="galeria.html" target="_blank"><i class="fas fa-images"></i> Galeria</a>
+                        <a href="qrcoude.html">qrcode</a>
+                    </nav>
+                </div>
+
+                <div class="hero">
+                    <div class="hero-content">
+                        <div class="badge-with-icon">
+                            <div class="title-icon">
+                                <img src="img/logo_SB.jpeg" alt="Ícone SB soluções agroflorestais">
+                                <span>DRONE PULVERIZADOR</span>
+                            </div>
+                            <div class="badge"><i class="fas fa-leaf"></i> Tecnologia + Sustentabilidade</div>
+                        </div>
+                        <h1>Controle de ervas daninhas com <span class="highlight">drone de alta precisão</span></h1>
+                        <p>Tratamento seletivo de pastagens, herbicida para folhas largas e plantas invasoras. Maximize
+                            a produtividade do seu pasto com agilidade e segurança.</p>
+                        <div class="btn-group">
+                            <a href="#simulador" class="btn btn-primary"><i class="fas fa-calculator"></i> Simular
+                                economia</a>
+                            <a href="#contato" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Fale com
+                                Teófilo</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <i class="fas fa-helicopter"></i>
+                        <i class="fas fa-tractor" style="font-size: 3rem; margin-left: 0.5rem; color: #e0ffc4;"></i>
+                        <p style="margin-top: 0.5rem; font-size: 0.8rem; color: #ffffffcc;">Drone agrícola +
+                            pulverização inteligente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seção de Atuação e Objetivos -->
+    <section id="atuacao">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-bullseye"></i> Nossa Atuação</h2>
+            <div class="objectives-section">
+                <div class="objectives-grid">
+                    <div class="objectives-card">
+                        <i class="fas fa-tree"></i>
+                        <h4>Pecuária</h4>
+                        <p>Pulverização em áreas de pastagem para pecuária de corte e leite</p>
+                    </div>
+                    <div class="objectives-card">
+                        <i class="fas fa-seedling"></i>
+                        <h4>Silvicultura</h4>
+                        <p>Tratamento de áreas florestais e reflorestamento</p>
+                    </div>
+                    <div class="objectives-card">
+                        <i class="fas fa-cane-sugar"></i>
+                        <h4>Cana-de-açúcar</h4>
+                        <p>Aplicação precisa em lavouras de cana</p>
+                    </div>
+                    <div class="objectives-card">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Soja & Milho</h4>
+                        <p>Pulverização em grandes lavouras de grãos</p>
+                    </div>
+                    <div class="objectives-card">
+                        <i class="fas fa-tractor"></i>
+                        <h4>Espalhamento de Sólidos</h4>
+                        <p>Distribuição de sementes e fertilizantes</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <div class="cnpj-info">
+                        <i class="fas fa-building"></i> CNPJ: 32.328.850/0001-00
+                    </div>
+                    <p style="margin-top: 1.5rem; color: #1a451f; font-weight: 500;">
+                        <i class="fas fa-check-circle"></i> Pulverização em área de pastagem | Pecuária | Silvicultura |
+                        Lavoura de cana-de-açúcar | Soja | Milho
+                        <br>
+                        <i class="fas fa-check-circle"></i> Espalhamento de sólidos | Sementes de pastagens
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+        <div class="container">
+            <h2 class="section-title">Tecnologia aérea para sua pastagem</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-spray-can-sparkles"></i>
+                    <h3>Herbicida seletivo</h3>
+                    <p>Combate ervas daninhas e folhas largas sem prejudicar o pasto. Produtos registrados e seguros.
+                    </p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-drone"></i>
+                    <h3>Mapeamento por drone</h3>
+                    <p>Identificação de focos de infestação com câmera multiespectral, pulverização localizada.</p>
+                </div>
+                <div class="card">
+                    <div class="service-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+                    <h3>Pulverização de Defensivos</h3>
+                    <p>Aplicação de herbicidas, fungicidas e inseticidas com gota controlada e penetração no dossel.</p>
+                    <div class="benefit-tag">✔️ Redução de deriva + aplicação em janela crítica</div>
+                </div>
+                <div class="card">
+                    <div class="service-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Biológicos e Nutrientes</h3>
+                    <p>Distribuição uniforme de microrganismos e fertilizantes foliares com preservação da eficácia
+                        biológica.</p>
+                    <div class="benefit-tag">✔️ Aumento da eficiência e uniformidade</div>
+                </div>
+                <div class="card">
+                    <div class="service-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Dispersão de Sementes & Sólidos</h3>
+                    <p>Sistema centrífugo para plantio de cobertura e aplicação de granulados com regularidade total.
+                    </p>
+                    <div class="benefit-tag">✔️ Cobertura homogênea, sem falhas</div>
+                </div>
+                <div class="card">
+                    <div class="service-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Mapeamento e Diagnóstico Aéreo</h3>
+                    <p>Identificação de falhas de plantio, estresse hídrico e infestação para aplicação em taxa
+                        variável.</p>
+                    <div class="benefit-tag">✔️ Decisão baseada em dados + economia localizada</div>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>+40% de eficiência</h3>
+                    <p>Redução de 30% no uso de defensivos comparado a métodos terrestres.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulador interativo -->
+    <section id="simulador">
+        <div class="container">
+            <h2 class="section-title">📊 Simule a eficiência da pulverização com drone</h2>
+            <div class="simulator">
+                <div class="sim-control">
+                    <label for="hectares"><i class="fas fa-map-marker-alt"></i> Área da pastagem (hectares): </label>
+                    <input type="range" id="hectares" min="1" max="300" value="50" step="1">
+                    <div><span id="areaValue">50</span> hectares</div>
+
+                    <div style="margin-top: 20px;">
+                        <p><strong>Método tradicional (trator + pulverizador)</strong> — tempo estimado: <span
+                                id="tempoTrad">8.3</span> horas</p>
+                        <p><strong>Com Drone TLCN DronePast</strong> — tempo estimado: <span id="tempoDrone">1.7</span>
+                            horas</p>
+                    </div>
+                    <div class="result">
+                        <i class="fas fa-water"></i> Economia de água e defensivos: <span id="economia">-82%</span> <br>
+                        <i class="fas fa-clock"></i> Tempo economizado: <span id="economiaHoras">6.6</span> horas
+                    </div>
+                    <p style="font-size: 0.85rem; margin-top: 1rem;">*Simulação baseada em média de 9.8 ha/h no drone vs
+                        5.2 ha/h no método tradicional. Redução de até 70% no uso de água.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Teófilo Campos Neto -->
+    <section id="sobre">
+        <div class="container">
+            <div class="about-section">
+                <div class="about-bio">
+                    <h2 class="section-title" style="text-align: left;">🌱 Teófilo Luiz Campos Neto</h2>
+                    <div class="justified-text">
+                        <p>Técnico Agricola e especialista em agricultura de precisão, Teófilo fundou a <strong>SB
+                                Soluções
+                                agroflorestal</strong> com a missão de incorporar tecnologia no manejo de pastagens no
+                            Centro-Oeste.
+                            Com mais de 12 anos de experiência no campo, ele uniu tecnologia aérea e técnicas
+                            sustentáveis
+                            para controlar ervas daninhas e insetos com eficiência e baixo impacto ambiental.</p>
+                        <p><i class="fas fa-check-circle" style="color:#2b7a3e;"></i> Certificação em pilotagem de
+                            drones
+                            agrícolas.<br>
+                            <i class="fas fa-check-circle" style="color:#2b7a3e;"></i> Parceiro de grandes fazendas de
+                            gado
+                            de corte e leite.<br>
+                            <i class="fas fa-check-circle" style="color:#2b7a3e;"></i> Redução de até 65% de herbicidas
+                            no
+                            solo com aplicação localizada.
+                        </p>
+                        <p><strong>Sigla oficial:</strong> <span
+                                style="background:#e0f0dd; padding: 0.2rem 0.6rem; border-radius: 40px;">SB Soluções
+                                agroflorestal</span> — Teófilo Campos Neto, aliado à tecnologia de precisão.</p>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-user-check" style="font-size: 3rem; color: #1f5e2c;"></i>
+                    <h3 style="margin: 0.75rem 0 0.5rem;">+350 fazendas atendidas</h3>
+                    <p>Mais de 28 mil hectares tratados com nossa frota de drones autônomos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <div class="container">
+            <div class="contact-area">
+                <h2 class="section-title" style="margin-bottom: 1rem;">📞 Vamos transformar sua pastagem?</h2>
+                <div class="contact-flex">
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone-alt"></i> Telefone / WhatsApp: <strong>+55 67 9259-7542</strong></p>
+                        <p><i class="fas fa-envelope"></i> E-mail: saobentosolucoesagroflorestal@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Atendimento: Segunda a Sexta, 7h às 18h</p>
+                        <p><i class="fas fa-building"></i> CNPJ: <strong>32.328.850/0001-00</strong></p>
+                        <a href="https://wa.me/556792597542?text=Olá%20Teófilo!%20Gostaria%20de%20um%20orçamento%20para%20pulverização%20com%20drone."
+                            class="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i> Clique e fale agora
+                            com Teófilo</a>
+                    </div>
+                    <div style="flex:1; background:#ffffffd0; border-radius: 1.5rem; padding: 1rem;">
+                        <p><i class="fas fa-map-pin"></i> Atuação: Mato Grosso do Sul, Goiás, Minas Gerais</p>
+                        <p><i class="fas fa-drone"></i> <strong>Diferencial TLCN:</strong> Laudo técnico de eficácia
+                            pós-aplicação.</p>
+                        <p><i class="fas fa-seedling"></i> <strong>Especialidades:</strong> Pastagem, cana, soja, milho,
+                            silvicultura</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER COM REDES SOCIAIS -->
+    <footer>
+        <div class="container">
+            <div class="social-label">
+                <i class="fas fa-share-alt"></i> Conecte-se conosco
+            </div>
+            <div class="footer-social">
+                <a href="https://wa.me/556792597542" class="social-icon whatsapp" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/saobento_solucoes?igsh=MWlxaXpsNjF5aTY1OA==" class="social-icon instagram" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/sbagrotech" class="social-icon facebook" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.youtube.com/@sbagrotech" class="social-icon youtube" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/sbagrotech" class="social-icon linkedin" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>© 2025 SB Soluções Agroflorestal - Pulverização inteligente com drone | Teófilo Luiz Campos Neto | Sigla:
+                    SB AgroTech</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">CNPJ: 32.328.850/0001-00 | <i class="fas fa-leaf"></i>
+                    Compromisso com a sustentabilidade e pastagens produtivas</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/portifolio.js"></script>
+    
+    <script>
+        // Script do simulador (mantido do original)
+        const hectaresInput = document.getElementById('hectares');
+        const areaValue = document.getElementById('areaValue');
+        const tempoTrad = document.getElementById('tempoTrad');
+        const tempoDrone = document.getElementById('tempoDrone');
+        const economiaSpan = document.getElementById('economia');
+        const economiaHorasSpan = document.getElementById('economiaHoras');
+
+        function updateSimulator() {
+            let hectares = parseFloat(hectaresInput.value);
+            areaValue.innerText = hectares;
+            let tempoTradicional = (hectares / 5.2).toFixed(1);
+            let tempoDroneCalc = (hectares / 9.8).toFixed(1);
+            tempoTrad.innerText = tempoTradicional;
+            tempoDrone.innerText = tempoDroneCalc;
+            let economiaPercentual = ((1 - (9.8 / 5.2)) * 100).toFixed(0);
+            economiaSpan.innerText = `-${economiaPercentual}%`;
+            let economiaHoras = (tempoTradicional - tempoDroneCalc).toFixed(1);
+            economiaHorasSpan.innerText = economiaHoras;
+        }
+
+        if (hectaresInput) {
+            hectaresInput.addEventListener('input', updateSimulator);
+            updateSimulator();
+        }
+    </script>
+</body>
+
+</html>

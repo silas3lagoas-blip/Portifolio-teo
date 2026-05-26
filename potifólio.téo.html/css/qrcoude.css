@@ -1,0 +1,277 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f7ec 0%, #e2ecd9 100%);
+            color: #1e3323;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Header simplificado */
+        .header {
+            background: linear-gradient(135deg, #0d2e1a 0%, #1b4d2e 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .logo p {
+            font-size: 0.7rem;
+            color: #c8e6b5;
+        }
+
+        .btn-voltar {
+            background: rgba(255,255,255,0.15);
+            padding: 0.5rem 1.2rem;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-voltar:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Card principal do QR Code */
+        .qr-card {
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.2);
+            overflow: hidden;
+            margin: 2rem 0;
+        }
+
+        .qr-header {
+            background: linear-gradient(135deg, #1b4d2e, #2d6a4f);
+            color: white;
+            padding: 1.5rem 2rem;
+            text-align: center;
+        }
+
+        .qr-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .qr-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .qr-body {
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        /* Área do QR Code */
+        .qr-display-area {
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+            background: #fafef7;
+            border-radius: 1.5rem;
+            padding: 2rem;
+            border: 2px dashed #d4e8ca;
+        }
+
+        #qrcode-container {
+            display: flex;
+            justify-content: center;
+            margin: 1rem 0;
+        }
+
+        .qr-display-area h3 {
+            color: #1b4d2e;
+            margin-bottom: 1rem;
+        }
+
+        /* Área de input e controles */
+        .qr-controls {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1b4d2e;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: 2px solid #e0ecd9;
+            border-radius: 1rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: 0.2s;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: #2d6a4f;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary {
+            background: #2d6a4f;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1b4d2e;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: #d4a373;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #c08a5a;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #2d6a4f;
+            color: #2d6a4f;
+        }
+
+        .btn-outline:hover {
+            background: #2d6a4f;
+            color: white;
+        }
+
+        /* Área de compartilhamento social */
+        .share-section {
+            background: #f5f9f2;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+
+        .share-section h4 {
+            margin-bottom: 1rem;
+            color: #1b4d2e;
+        }
+
+        .social-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+            color: white;
+        }
+
+        .social-btn.whatsapp { background: #25D366; }
+        .social-btn.facebook { background: #1877f2; }
+        .social-btn.twitter { background: #1da1f2; }
+        .social-btn.linkedin { background: #0077b5; }
+
+        .social-btn:hover {
+            transform: translateY(-3px);
+            filter: brightness(0.95);
+        }
+
+        .link-info {
+            margin-top: 1rem;
+            padding: 0.8rem;
+            background: #e8f0e4;
+            border-radius: 1rem;
+            font-size: 0.8rem;
+            word-break: break-all;
+            color: #3a5a40;
+        }
+
+        .link-info a {
+            color: #2d6a4f;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #6b8c5c;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 1rem;
+            }
+            .qr-body {
+                padding: 1rem;
+            }
+        }

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Galeria - SB Soluções Agroflorestal | Trabalhos realizados</title>
+    <link rel="icon" href="icon/icon_dronepast.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="css/galeria.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo-area">
+            <div class="logo-icon">
+                <img src="img/logo_SB.jpeg" alt="Logo SB Soluções Agroflorestal">
+            </div>
+            <div class="logo-text">
+                <h2>SB SOLUÇÕES AGROFLORESTAL</h2>
+                <p>Galeria de Trabalhos | Avaliações</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Início</a>
+            <button class="admin-btn" id="openAdminBtn"><i class="fas fa-lock"></i> Admin</button>
+            <a href="index.html" class="btn-voltar"><i class="fas fa-arrow-left"></i> Voltar</a>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <!-- Estatísticas e Filtros -->
+    <div class="stats-bar">
+        <div class="rating-stats">
+            <i class="fas fa-star" style="color: #ffc107;"></i>
+            <span id="avgRating">0.0</span> média
+            <span style="margin-left: 0.5rem;">⭐ <span id="totalRatings">0</span> avaliações</span>
+        </div>
+        <div class="rating-stats">
+            <i class="fas fa-heart" style="color: #e74c3c;"></i>
+            <span id="totalLikes">0</span> curtidas totais
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="foto">📷 Fotos</button>
+            <button class="filter-btn" data-filter="video">🎥 Vídeos</button>
+        </div>
+    </div>
+
+    <!-- Grid da galeria -->
+    <div id="galleryGrid" class="gallery-grid">
+        <!-- Os itens serão inseridos via JS -->
+    </div>
+</div>
+
+<!-- Modal de Login do Administrador -->
+<div id="loginModal" class="modal">
+    <div class="modal-content login-modal">
+        <span class="close-modal" id="closeLoginModal">&times;</span>
+        <h3><i class="fas fa-shield-alt"></i> Acesso Administrativo</h3>
+        <p style="font-size: 0.8rem; color: #666;">Digite a senha para publicar conteúdo</p>
+        
+        <label>Senha de administrador</label>
+        <input type="password" id="adminPassword" placeholder="Digite a senha">
+        
+        <button id="loginBtn"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+        <p style="font-size: 0.7rem; margin-top: 0.8rem; color:#888;">* Apenas o administrador pode adicionar fotos e vídeos</p>
+    </div>
+</div>
+
+<!-- Modal Administrativo (após login) -->
+<div id="adminModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <h3><i class="fas fa-plus-circle"></i> Adicionar novo trabalho</h3>
+        <p style="font-size: 0.8rem; color: #2b7a3e;"><i class="fas fa-check-circle"></i> Modo administrador ativo</p>
+        
+        <label>Título do trabalho *</label>
+        <input type="text" id="itemTitle" placeholder="Ex: Pulverização em pastagem - Fazenda Santa Maria">
+        
+        <label>Descrição</label>
+        <textarea id="itemDesc" rows="2" placeholder="Descreva o local, cultura, resultados..."></textarea>
+        
+        <label>Tipo de mídia *</label>
+        <select id="mediaType">
+            <option value="foto">📷 Foto (upload de arquivo)</option>
+            <option value="video">🎥 Vídeo (link do YouTube/Vimeo ou arquivo)</option>
+        </select>
+        
+        <label id="fileLabel">Arquivo de imagem (JPG/PNG) *</label>
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/jpg,video/mp4">
+        
+        <div id="videoUrlDiv" style="display: none;">
+            <label>Ou link do vídeo (YouTube/Vimeo)</label>
+            <input type="text" id="videoUrl" placeholder="https://youtu.be/... ou https://vimeo.com/...">
+        </div>
+        
+        <button id="saveItemBtn"><i class="fas fa-save"></i> Salvar na Galeria</button>
+        <button id="logoutBtn" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Sair do modo Admin</button>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2025 SB Soluções Agroflorestal - Galeria de Trabalhos | Avalie e curta nossos serviços</p>
+        <p style="margin-top: 0.5rem; font-size: 0.8rem;"><i class="fas fa-drone"></i> Pulverização de precisão com drone</p>
+    </div>
+</footer>
+<script src="js/galeria.js"></script>
+</body>
+</html>
